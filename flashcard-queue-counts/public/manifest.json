@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "id": "flashcard-queue-counts",
+  "name": "Flashcard Queue Counts",
+  "author": "RemNote",
+  "repoUrl": "https://github.com/remnoteio/remnote-official-plugins/tree/main/flashcard-queue-counts",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "description": "Shows New, Learning and Review counts below the answer buttons.",
+  "enableOnMobile": true,
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}

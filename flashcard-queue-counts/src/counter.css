@@ -1,0 +1,43 @@
+html,
+body {
+  margin: 0;
+  background: transparent;
+}
+.queue-counts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px clamp(8px, 4vw, 20px);
+  padding-bottom: 5px;
+  color: #72728b;
+  font:
+    14px / 1.5 Inter,
+    system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.count-new b {
+  color: #3265cf;
+}
+.count-learning b {
+  color: #bd5438;
+}
+.count-review b {
+  color: #16834c;
+}
+.count[aria-current] {
+  text-decoration: underline 2px;
+  text-underline-offset: 5px;
+}
+body.dark .queue-counts {
+  color: #b0b0c5;
+}
+body.dark .count-new b {
+  color: #9ab9ff;
+}
+body.dark .count-learning b {
+  color: #ffb29e;
+}
+body.dark .count-review b {
+  color: #7fd5aa;
+}
